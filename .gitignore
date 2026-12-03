@@ -3,5 +3,3 @@ obj/
 .vs/
 *.user
 *.suo
-# konuşma modeli büyük olduğu için depoya eklenmez
-model/

@@ -14,16 +14,18 @@ Nesne Tabanlı Programlama (YMH 219) dersi için yazılan metni Türkçe okuyan 
 
 ## Kurulum ve Çalıştırma
 
-Gereksinim: Windows 10/11, .NET 8 SDK, Türkçe konuşma sesi ve mikrofon.
+Gereksinim: 64 bit Windows 10/11, .NET 8 SDK (veya ".NET masaüstü geliştirme" yüklü Visual Studio 2022), Windows Türkçe konuşma sesi ve mikrofon. İlk derlemede NuGet paketleri için internet gerekir.
 
-1. Depoyu indir.
-2. [Vosk model sayfasından](https://alphacephei.com/vosk/models) `vosk-model-small-tr-0.3.zip` dosyasını indir (yaklaşık 35 MB).
-3. Zip içindeki `vosk-model-small-tr-0.3` klasörünü proje klasörüne çıkar ve adını `model` yap. `model/final.mdl` dosyası bulunmalıdır.
-4. Çalıştır:
+Türkçe konuşma tanıma modeli `model` klasöründe depoyla birlikte gelir; ayrıca indirmek gerekmez.
 
 ```bash
 dotnet run
 ```
+
+Başka bilgisayarda sorun çıkarsa:
+
+- Türkçe ses bulunamadı uyarısı: Windows Ayarları > Saat ve dil > Konuşma bölümünden Türkçe sesi ekle.
+- Konuşma tanıma açılmıyorsa: Microsoft Visual C++ Redistributable (x64) kurulu olmalıdır.
 
 Mikrofon algılanmazsa: Windows Ayarları > Gizlilik ve güvenlik > Mikrofon bölümünden masaüstü uygulamalarının erişimine izin ver.
 
@@ -56,5 +58,5 @@ Mikrofon algılanmazsa: Windows Ayarları > Gizlilik ve güvenlik > Mikrofon bö
 ## Bilinen Sınırlamalar
 
 - Küçük Türkçe model her kelimeyi doğru tanıyamaz; noktalama ve büyük harf üretmez.
-- Konuşma modeli depoya eklenmemiştir, ayrıca indirilmelidir.
+- Konuşma modeli: [Vosk](https://alphacephei.com/vosk/models) `vosk-model-small-tr-0.3`; lisans bilgisi model sayfasındadır.
 - Okuma ve dinleme aynı anda yapılamaz.
